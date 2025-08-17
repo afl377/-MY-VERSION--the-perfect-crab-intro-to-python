@@ -24,6 +24,8 @@ print(note)
 print(note[0])
 # In programming, we count from zero — 'T' is the zeroth character.
 
+print(note[1])
+
 # And the last character like this:
 
 print(note[-1])
@@ -47,7 +49,7 @@ print("Function: get_first_letter")
 
 def get_first_letter(the_str):
   # Return the first letter of the string
-  pass
+  return the_str[0]
 
 check_that_these_are_equal(
   get_first_letter("The king granted them"),
@@ -66,7 +68,7 @@ print("Function: get_last_letter")
 
 def get_last_letter(the_str):
   # Return the last letter of the string
-  pass
+  return the_str[-1]
 
 check_that_these_are_equal(
   get_last_letter("The king granted them"),
@@ -85,7 +87,7 @@ print("Function: get_nth_letter")
 
 def get_nth_letter(the_str, n):
   # Return the letter of the string at the specified index
-  pass
+  return the_str[n]
 
 check_that_these_are_equal(
   get_nth_letter("The king granted them", 4),
@@ -104,7 +106,7 @@ print("Function: get_letters_between_four_and_eight")
 
 def get_letters_between_four_and_eight(the_str):
   # Return the section of the string between indexes four and eight
-  pass
+  return the_str[4:8]
 
 check_that_these_are_equal(
   get_letters_between_four_and_eight("The king granted them"),
